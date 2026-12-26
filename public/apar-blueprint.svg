@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 560" width="320" height="560" role="img" aria-label="Gambar teknik APAR">
+  <!--
+    Aset latar Firecek Wrapped: gambar teknik (blueprint) sebuah APAR.
+    Satu warna (#2B63B1, biru brand Firecek), tanpa isian, supaya bisa dipakai
+    sebagai grafis latar tipis di atas kertas maupun di atas tinta gelap.
+  -->
+  <g fill="none" stroke="#2B63B1" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- sumbu tengah -->
+    <line x1="160" y1="70" x2="160" y2="538" stroke-width="1" stroke-dasharray="7 7" opacity="0.5"/>
+
+    <!-- tabung: pundak membulat, dasar lebih datar -->
+    <path d="M96 226 C 96 204 118 196 160 196 C 202 196 224 204 224 226
+             L224 486 Q224 502 208 502 L112 502 Q96 502 96 486 Z" stroke-width="3"/>
+    <line x1="106" y1="230" x2="214" y2="230" stroke-width="1.5" opacity="0.5"/>
+    <line x1="106" y1="478" x2="214" y2="478" stroke-width="2" opacity="0.75"/>
+
+    <!-- leher -->
+    <rect x="142" y="174" width="36" height="24" stroke-width="2.5"/>
+    <!-- badan katup -->
+    <rect x="124" y="140" width="72" height="34" rx="6" stroke-width="3"/>
+
+    <!-- pegangan angkat (bawah) -->
+    <line x1="130" y1="132" x2="196" y2="120" stroke-width="7"/>
+    <!-- tuas tekan (atas) -->
+    <line x1="130" y1="108" x2="208" y2="94" stroke-width="7"/>
+    <!-- engsel tuas -->
+    <line x1="132" y1="110" x2="132" y2="132" stroke-width="2" opacity="0.7"/>
+
+    <!-- pin pengaman + segel -->
+    <circle cx="112" cy="118" r="9" stroke-width="2.5"/>
+    <line x1="121" y1="119" x2="132" y2="121" stroke-width="2.5"/>
+
+    <!-- manometer -->
+    <line x1="196" y1="150" x2="224" y2="136" stroke-width="2.5"/>
+    <circle cx="242" cy="126" r="17" stroke-width="3"/>
+    <circle cx="242" cy="126" r="10" stroke-width="1" opacity="0.45"/>
+    <line x1="242" y1="126" x2="250" y2="115" stroke-width="2.5"/>
+    <path d="M230 120 A 14 14 0 0 1 254 120" stroke-width="1.5" opacity="0.65"/>
+
+    <!-- selang -->
+    <path d="M196 168 C 258 190 274 252 254 302" stroke-width="3.5"/>
+    <!-- corong -->
+    <path d="M243 294 L272 310 L258 336 L229 320 Z" stroke-width="3"/>
+    <line x1="236" y1="307" x2="265" y2="323" stroke-width="1.5" opacity="0.55"/>
+
+    <!-- panel label -->
+    <rect x="114" y="276" width="92" height="114" rx="7" stroke-width="2"/>
+    <line x1="128" y1="302" x2="192" y2="302" stroke-width="2" opacity="0.7"/>
+    <line x1="128" y1="320" x2="178" y2="320" stroke-width="1.5" opacity="0.5"/>
+    <line x1="128" y1="338" x2="186" y2="338" stroke-width="1.5" opacity="0.5"/>
+    <line x1="128" y1="356" x2="166" y2="356" stroke-width="1.5" opacity="0.5"/>
+
+    <!-- garis dimensi kiri (tinggi) -->
+    <g stroke-width="1.5" opacity="0.6">
+      <line x1="58" y1="196" x2="58" y2="502"/>
+      <line x1="50" y1="196" x2="66" y2="196"/>
+      <line x1="50" y1="502" x2="66" y2="502"/>
+      <path d="M53 204 L58 194 L63 204"/>
+      <path d="M53 494 L58 504 L63 494"/>
+    </g>
+
+    <!-- garis dimensi bawah (diameter) -->
+    <g stroke-width="1.5" opacity="0.6">
+      <line x1="96" y1="526" x2="224" y2="526"/>
+      <line x1="96" y1="518" x2="96" y2="534"/>
+      <line x1="224" y1="518" x2="224" y2="534"/>
+      <path d="M104 521 L94 526 L104 531"/>
+      <path d="M216 521 L226 526 L216 531"/>
+    </g>
+
+    <!-- penunjuk ke manometer -->
+    <g stroke-width="1.5" opacity="0.55">
+      <circle cx="286" cy="74" r="4"/>
+      <line x1="284" y1="78" x2="256" y2="112"/>
+    </g>
+
+    <!-- penunjuk ke corong -->
+    <g stroke-width="1.5" opacity="0.55">
+      <circle cx="294" cy="372" r="4"/>
+      <line x1="291" y1="369" x2="266" y2="338"/>
+    </g>
+
+  </g>
+</svg>

@@ -1,3 +1,96 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* --- Salju halaman pembuka ---
+   Keyframes sengaja ditaruh di sini, bukan di tailwind.config.js: berkas CSS
+   ikut module graph Vite sehingga selalu ikut ter-reload, sedangkan perubahan
+   pada config Tailwind bisa tidak terbaca oleh server dev yang sudah lama
+   berjalan — dan salju jadi diam. */
+@keyframes snow-fall {
+  from {
+    top: -8%;
+  }
+  to {
+    top: 106%;
+  }
+}
+
+@keyframes snow-drift {
+  0%,
+  100% {
+    transform: translateX(-8px);
+  }
+  50% {
+    transform: translateX(8px);
+  }
+}
+
+.snow-fall {
+  animation: snow-fall 11s linear infinite;
+}
+
+.snow-drift {
+  animation: snow-drift 5s ease-in-out infinite;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-[#03060F] font-sans text-white antialiased;
+    margin: 0;
+    overscroll-behavior: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: #2b63b1;
+    color: #ffffff;
+  }
+
+  /* Scrollbar halus untuk area yang bisa di-scroll (mis. teks share) */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.22);
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Hormati preferensi pengguna yang meminimalkan animasi */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
